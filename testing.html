@@ -1,32 +1,122 @@
 
-<section class="author-books" id="authors">
-  <h2>Meet Our Authors</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <div class="bookshelf">
+<title>Our Wonderful Authors</title>
 
-    <a href="#" class="book book-1">
-      <span>Georgia Leighton</span>
-    </a>
+<style>
+body {
+  margin: 0;
+  background: #ead9b7;
+  font-family: Georgia, serif;
+}
 
-    <a href="#" class="book book-2">
-      <span>Sarah Underwood</span>
-    </a>
+.author-books {
+  padding: 60px 20px;
+  text-align: center;
+}
 
-    <a href="#" class="book book-3">
-      <span>Imani Errui</span>
-    </a>
+.author-books h1 {
+  color: #49332f;
+  margin-bottom: 40px;
+}
 
-    <a href="#" class="book book-4">
-      <span>Katie Lumsden</span>
-    </a>
+.bookshelf {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 6px;
+  padding: 10px;
+  border-bottom: 12px solid #49332f;
+  max-width: 800px;
+  margin: auto;
+}
 
-    <a href="#" class="book book-5">
-      <span>Heba Al-Wasity</span>
-    </a>
+.book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 270px;
+  color: #e9c98a;
+  text-decoration: none;
+  box-shadow: 3px 4px 8px #0005;
+  transition: transform .3s;
+  border-radius: 3px;
+}
 
-  </div>
+.book:hover {
+  transform: translateY(-15px);
+}
+
+.book span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.book-1 { background: #a0171d; height: 260px; }
+.book-2 { background: #49332f; height: 290px; }
+.book-3 { background: #c77b68; height: 250px; }
+.book-4 { background: #6d443c; height: 310px; }
+.book-5 { background: #761016; height: 275px; }
+
+@media(max-width: 600px) {
+  .bookshelf {
+    flex-wrap: wrap;
+    border: none;
+  }
+
+  .book {
+    width: 45px;
+    height: 200px;
+  }
+
+  .book span {
+    font-size: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="author-books">
+
+<h1>Our Wonderful Authors</h1>
+
+<div class="bookshelf">
+
+<a href="#" class="book book-1">
+<span>Georgia Leighton</span>
+</a>
+
+<a href="#" class="book book-2">
+<span>Sarah Underwood</span>
+</a>
+
+<a href="#" class="book book-3">
+<span>Imani Errui</span>
+</a>
+
+<a href="#" class="book book-4">
+<span>Katie Lumsden</span>
+</a>
+
+<a href="#" class="book book-5">
+<span>Heba Al-Wasity</span>
+</a>
+
+</div>
 </section>
 
+</body>
+</html>
 
 
 /* AUTHOR BOOKS SECTION */
