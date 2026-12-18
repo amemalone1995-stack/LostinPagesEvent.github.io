@@ -1,17 +1,57 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Our Wonderful Authors | Lost in Pages</title>
+
 <style>
 
-/* AUTHOR BOOK SECTION */
+/* GENERAL PAGE STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  background: #ead9b7;
+  color: #49332f;
+}
+
+/* AUTHOR SECTION */
 
 .author-books {
-  padding: 60px 20px;
+  width: 100%;
+  min-height: 500px;
+  padding: 70px 20px 90px;
   background: #ead9b7;
+  text-align: center;
+}
+
+/* HEADING */
+
+.author-books h1 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: normal;
+  color: #49332f;
+  margin: 0 0 15px;
+  letter-spacing: 1px;
+}
+
+/* SUBHEADING */
+
+.author-books .subtitle {
+  font-size: 16px;
+  color: #76594b;
+  margin-bottom: 55px;
+  font-style: italic;
 }
 
 /* BOOKSHELF */
@@ -20,10 +60,12 @@
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: 5px;
+  gap: 6px;
   max-width: 1100px;
-  margin: auto;
+  margin: 0 auto;
+  padding: 0 15px;
   perspective: 1000px;
+  border-bottom: 12px solid #49332f;
 }
 
 /* INDIVIDUAL BOOKS */
@@ -33,81 +75,184 @@
   display: flex;
   align-items: center;
   justify-content: center;
+
   flex: 0 0 65px;
   height: 280px;
+
   text-decoration: none;
-  color: #ead9b7;
+  color: #e9c98a;
+
   border-radius: 3px 5px 5px 3px;
 
   box-shadow:
-    inset 5px 0 8px rgba(255,255,255,.15),
-    inset -4px 0 6px rgba(0,0,0,.2),
-    4px 5px 8px rgba(0,0,0,.2);
+    inset 5px 0 8px rgba(255,255,255,0.15),
+    inset -4px 0 6px rgba(0,0,0,0.2),
+    4px 5px 8px rgba(0,0,0,0.2);
 
-  transition: transform .3s ease;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+
   transform-origin: bottom center;
+  overflow: hidden;
 }
 
-/* AUTHOR NAMES */
+/* BOOK SPINE TEXT */
 
 .book span {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
+
   font-family: Georgia, serif;
-  font-size: 15px;
-  letter-spacing: 1px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+
   text-align: center;
+  text-transform: uppercase;
 }
 
-/* HOVER EFFECT */
+/* DECORATIVE BOOK SPINE DETAILS */
+
+.book::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 7px;
+  right: 7px;
+
+  border-top: 1px solid rgba(233,201,138,0.65);
+  border-bottom: 1px solid rgba(233,201,138,0.65);
+
+  pointer-events: none;
+}
+
+/* LEFT EDGE SHADING */
+
+.book::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background: rgba(0,0,0,0.18);
+  pointer-events: none;
+}
+
+/* BOOK HOVER EFFECT */
 
 .book:hover {
   transform: translateY(-15px) rotate(-2deg);
+
+  box-shadow:
+    0 12px 18px rgba(0,0,0,0.3),
+    inset 5px 0 8px rgba(255,255,255,0.15);
 }
 
-/* BOOK COLOURS AND HEIGHTS */
+/* INDIVIDUAL BOOK COLOURS */
 
 .book-1 {
-  background: #a0171d;
+  background: linear-gradient(
+    90deg,
+    #761016,
+    #a0171d,
+    #761016
+  );
   height: 260px;
 }
 
 .book-2 {
-  background: #49332f;
+  background: linear-gradient(
+    90deg,
+    #30201e,
+    #49332f,
+    #30201e
+  );
   height: 290px;
 }
 
 .book-3 {
-  background: #c77b68;
+  background: linear-gradient(
+    90deg,
+    #a65e50,
+    #c77b68,
+    #a65e50
+  );
   height: 250px;
 }
 
 .book-4 {
-  background: #6d443c;
+  background: linear-gradient(
+    90deg,
+    #503029,
+    #6d443c,
+    #503029
+  );
   height: 310px;
 }
 
 .book-5 {
-  background: #a0171d;
+  background: linear-gradient(
+    90deg,
+    #761016,
+    #a0171d,
+    #761016
+  );
   height: 275px;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .bookshelf {
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: none;
+  }
+
+  .book {
+    flex-basis: 55px;
+  }
+
+  .author-books h1 {
+    font-size: 32px;
+  }
+
 }
 
 /* MOBILE RESPONSIVENESS */
 
-@media (max-width: 600px) {
+@media (max-width: 480px) {
+
+  .author-books {
+    padding: 45px 10px 60px;
+  }
+
+  .author-books h1 {
+    font-size: 26px;
+  }
+
+  .author-books .subtitle {
+    font-size: 14px;
+    margin-bottom: 35px;
+  }
 
   .bookshelf {
+    justify-content: center;
     flex-wrap: wrap;
     gap: 8px;
   }
 
   .book {
-    flex-basis: 45px;
+    flex: 0 0 45px;
     height: 200px;
   }
 
   .book span {
-    font-size: 11px;
+    font-size: 10px;
+    letter-spacing: 1px;
   }
 
 }
@@ -117,7 +262,15 @@
 
 <body>
 
-<section class="author-books">
+<!-- AUTHOR BOOK SECTION -->
+
+<section class="author-books" id="authors">
+
+  <h1>Our Wonderful Authors</h1>
+
+  <p class="subtitle">
+    A library of stories, dreams and imagination
+  </p>
 
   <div class="bookshelf">
 
