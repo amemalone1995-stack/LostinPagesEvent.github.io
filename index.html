@@ -481,11 +481,12 @@ header {
     flex: 0 0 auto;
     width: clamp(180px, 22vw, 260px);
     margin-right: 25px;
+    overflow:hidden;
     padding: 12px;
     position: relative;
     text-align: center;
 
-    background: url("images/background.png") center/cover no-repeat;
+    background: url("images/background.png") center/100% 100% no-repeat;
 
     border: 2px solid #c9dfff;
     border-radius: 14px;
@@ -520,6 +521,8 @@ header {
 }
 
 
+
+
 /* Author photograph - smaller inside frame */
 
 .author-card a img:not(.frame-overlay) {
@@ -532,6 +535,7 @@ header {
     height: 80%;
 
     object-fit: cover;
+    object-position: center;
 
     z-index: 1;
 }
