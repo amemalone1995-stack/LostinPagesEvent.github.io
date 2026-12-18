@@ -487,8 +487,9 @@ header {
 ```
 
 
+
 /* =========================================
-   ENCHANTED CELESTIAL AUTHOR FRAMES
+   CELESTIAL AUTHOR PHOTO FRAMES
 ========================================= */
 
 .author-card {
@@ -515,7 +516,7 @@ header {
         inset 0 0 15px rgba(255,255,255,0.12);
 }
 
-/* Celestial decoration */
+/* Decorative stars */
 
 .author-card::before {
     content: "✧ ☾ ✦ ☽ ✧";
@@ -527,33 +528,7 @@ header {
     text-shadow: 0 0 6px white, 0 0 15px #6495ed;
 }
 
-/* AUTHOR CARD */
-
-.author-card {
-    flex: 0 0 auto;
-    width: clamp(180px, 22vw, 260px);
-    margin-right: 25px;
-    padding: 12px;
-    position: relative;
-    text-align: center;
-
-    background: linear-gradient(
-        145deg,
-        #273d79,
-        #101943,
-        #273d79
-    );
-
-    border: 2px solid #c9dfff;
-    border-radius: 14px;
-
-    box-shadow:
-        0 0 10px rgba(190,220,255,0.5),
-        0 0 25px rgba(100,149,237,0.35),
-        inset 0 0 15px rgba(255,255,255,0.12);
-}
-
-/* IMAGE AREA */
+/* Image container */
 
 .author-card a {
     display: block;
@@ -564,7 +539,7 @@ header {
     border-radius: 7px;
 }
 
-/* AUTHOR PHOTOGRAPH */
+/* Author photograph */
 
 .author-card a img:not(.frame-overlay) {
     position: absolute;
@@ -575,9 +550,9 @@ header {
     z-index: 1;
 }
 
-/* TRANSPARENT FRAME OVERLAY */
+/* Transparent frame */
 
-.author-card a .frame-overlay {
+.author-card a img.frame-overlay {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -587,7 +562,7 @@ header {
     pointer-events: none;
 }
 
-/* AUTHOR NAME */
+/* Author name */
 
 .author-card span {
     display: block;
@@ -598,20 +573,6 @@ header {
     color: white;
 }
 
-/* CELESTIAL DECORATION */
-
-.author-card::before {
-    content: "✧ ☾ ✦ ☽ ✧";
-    display: block;
-    color: #e5f1ff;
-    font-size: 19px;
-    letter-spacing: 5px;
-    padding: 2px 0 12px;
-    text-shadow: 0 0 6px white, 0 0 15px #6495ed;
-}
-
-/* MOBILE */
-
 @media (max-width: 768px) {
     .author-card {
         width: 170px;
@@ -621,9 +582,7 @@ header {
     .author-card a {
         height: 220px;
     }
-
 }
-
 
 /* YOUR OWN FRAME OVERLAY */
 
@@ -1555,6 +1514,8 @@ footer {
 <div class="image-carousel">
 
 <div class="carousel-track">
+
+
 
 
 <div class="author-card">
