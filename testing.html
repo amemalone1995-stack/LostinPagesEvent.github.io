@@ -1,8 +1,11 @@
-<section class="author-books">
+
+<section class="author-books" id="authors">
+  <h2>Meet Our Authors</h2>
+
   <div class="bookshelf">
 
     <a href="#" class="book book-1">
-      <span>Georiga Leighton</span>
+      <span>Georgia Leighton</span>
     </a>
 
     <a href="#" class="book book-2">
@@ -24,81 +27,197 @@
   </div>
 </section>
 
+
+
+/* AUTHOR BOOKS SECTION */
+
 .author-books {
-  padding: 60px 20px;
+  padding: 70px 20px;
   background: #ead9b7;
+  text-align: center;
 }
+
+.author-books h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #49332f;
+  margin-bottom: 45px;
+}
+
+/* BOOKSHELF */
 
 .bookshelf {
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: 5px;
+  gap: 6px;
   max-width: 1100px;
-  margin: auto;
+  margin: 0 auto;
   perspective: 1000px;
+  border-bottom: 12px solid #49332f;
+  padding: 0 15px 0;
 }
+
+/* INDIVIDUAL BOOKS */
 
 .book {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
+
   width: 65px;
   height: 280px;
+
   text-decoration: none;
-  color: #ead9b7;
+  color: #e9c98a;
+
   border-radius: 3px 5px 5px 3px;
+
   box-shadow:
-    inset 5px 0 8px rgba(255,255,255,.15),
-    inset -4px 0 6px rgba(0,0,0,.2),
-    4px 5px 8px rgba(0,0,0,.2);
-  transition: transform .3s ease;
+    inset 5px 0 8px rgba(255,255,255,0.15),
+    inset -4px 0 6px rgba(0,0,0,0.25),
+    4px 5px 8px rgba(0,0,0,0.2);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+
   transform-origin: bottom center;
+  overflow: hidden;
 }
+
+/* BOOK SPINE TEXT */
 
 .book span {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
+
   font-family: Georgia, serif;
-  font-size: 15px;
-  letter-spacing: 1px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+
   text-align: center;
+  text-transform: uppercase;
 }
+
+/* DECORATIVE SPINE DETAILS */
+
+.book::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 7px;
+  right: 7px;
+
+  border-top: 1px solid rgba(233,201,138,0.65);
+  border-bottom: 1px solid rgba(233,201,138,0.65);
+
+  pointer-events: none;
+}
+
+.book::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background: rgba(0,0,0,0.18);
+}
+
+/* HOVER EFFECT */
 
 .book:hover {
   transform: translateY(-15px) rotate(-2deg);
+
+  box-shadow:
+    0 12px 18px rgba(0,0,0,0.3),
+    inset 5px 0 8px rgba(255,255,255,0.15);
 }
 
+/* INDIVIDUAL BOOK COLOURS AND HEIGHTS */
+
 .book-1 {
-  background: #a0171d;
+  background: linear-gradient(
+    90deg,
+    #761016,
+    #a0171d,
+    #761016
+  );
   height: 260px;
 }
 
 .book-2 {
-  background: #49332f;
+  background: linear-gradient(
+    90deg,
+    #30201e,
+    #49332f,
+    #30201e
+  );
   height: 290px;
 }
 
 .book-3 {
-  background: #c77b68;
+  background: linear-gradient(
+    90deg,
+    #a65e50,
+    #c77b68,
+    #a65e50
+  );
   height: 250px;
 }
 
 .book-4 {
-  background: #6d443c;
+  background: linear-gradient(
+    90deg,
+    #503029,
+    #6d443c,
+    #503029
+  );
   height: 310px;
 }
 
 .book-5 {
-  background: #a0171d;
+  background: linear-gradient(
+    90deg,
+    #761016,
+    #a0171d,
+    #761016
+  );
   height: 275px;
 }
 
-@media (max-width: 600px) {
+/* TABLET */
+
+@media (max-width: 768px) {
   .bookshelf {
     flex-wrap: wrap;
+    align-items: flex-end;
     gap: 8px;
+  }
+
+  .book {
+    width: 55px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .author-books {
+    padding: 45px 10px;
+  }
+
+  .author-books h2 {
+    font-size: 25px;
+  }
+
+  .bookshelf {
+    justify-content: center;
+    flex-wrap: wrap;
+    border-bottom: none;
   }
 
   .book {
@@ -107,6 +226,7 @@
   }
 
   .book span {
-    font-size: 11px;
+    font-size: 10px;
+    letter-spacing: 1px;
   }
 }
