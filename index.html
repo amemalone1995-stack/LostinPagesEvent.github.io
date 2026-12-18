@@ -522,27 +522,38 @@ header {
     border-radius: 7px;
 }
 
-/* Author photograph */
+
+/* Author photograph - smaller inside frame */
 
 .author-card a img:not(.frame-overlay) {
     position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
+
+    top: 10%;
+    left: 10%;
+
+    width: 80%;
+    height: 80%;
+
     object-fit: cover;
+
     z-index: 1;
 }
 
-/* AUTHOR PHOTO FRAME OVERLAY */
+/* Decorative frame - fills the whole container */
 
 .author-card a img.frame-overlay {
     position: absolute;
+
     top: 0;
     left: 0;
+
     width: 100%;
     height: 100%;
+
     object-fit: fill;
-    z-index: 5;
+
+    z-index: 2;
+
     pointer-events: none;
 }
     
