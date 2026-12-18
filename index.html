@@ -359,9 +359,10 @@ header {
 }
 
 
-/* ================================
+
+/* =================================
    AUTHOR IMAGE CAROUSEL
-================================ */
+================================= */
 
 .image-carousel {
     width: min(100%, 1200px);
@@ -369,129 +370,34 @@ header {
     overflow: hidden;
     border-radius: 16px;
     border: 3px solid rgba(156, 199, 255, 0.7);
-    box-shadow:
-        0 0 20px rgba(156, 199, 255, 0.35);
-    position: relative;
+    box-shadow: 0 0 20px rgba(156, 199, 255, 0.35);
 }
-
 
 .carousel-track {
     display: flex;
     width: max-content;
     align-items: stretch;
     animation: scrollImages 120s linear infinite;
-    will-change: transform;
 }
 
-
-/* Each author */
-.author-card {
-    flex: 0 0 auto;
-    width: clamp(180px, 22vw, 260px);
-    margin-right: 20px;
-    text-align: center;
-    background: var(--night);
-    overflow: visible;
-    border-radius: 12px;
-    color: var(—-magic);
-}
-
-/* Author photograph */
-.author-card img {
-    display: block;
-    width: 100%;
-    height: clamp(220px, 28vw, 320px);
-    object-fit: cover;
-}
-
-/* Author name */
-.author-card span {
-    display: block;
-    padding: 15px 8px 8px;
-    font-family: "Cinzel Decorative", serif;
-    font-size: clamp(0.75rem, 1.5vw, 1rem);
-    line-height: 1.3;
-    color: var(--magic);
-}
-
-/* Existing standalone carousel images */
-.carousel-track > img {
-    flex: 0 0 auto;
-    width: clamp(220px, 25vw, 350px);
-    height: clamp(220px, 28vw, 320px);
-    object-fit: cover;
-    margin-right: 20px;
-    border-radius: 12px;
-}
-
-/*
-   IMPORTANT:
-   The track contains two identical sets of cards.
-   Moving -50% means the first set disappears
-   exactly as the second set takes its place.
-*/
-@keyframes scrollImages {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-50%);
-    }
-
-}
-
-/* Mobile */
-@media (max-width: 768px) {
-
-    .author-card {
-        width: 170px;
-        margin-right: 15px;
-    }
-
-    .author-card img {
-        height: 220px;
-    }
-
-    .carousel-track {
-        animation-duration: 90s;
-    }
-}
-
-/* Respect reduced-motion settings */
-@media (prefers-reduced-motion: reduce) {
-
-    .carousel-track {
-        animation: none;
-        transform: none;
-    }
-}
-
-
-
-
-
-    
-/* =========================================
-   CELESTIAL AUTHOR PHOTO FRAMES
-========================================= */
+/* AUTHOR CARD */
 
 .author-card {
-    flex: 0 0 auto;
-    width: clamp(180px, 22vw, 260px);
-    margin-right: 25px;
-    overflow:hidden;
-    padding: 12px;
+    flex: 0 0 190px;
+    width: 190px;
+    margin-right: 20px;
+    padding: 10px;
     position: relative;
     text-align: center;
+    overflow: hidden;
 
+    background: var(--night);
     border: 2px solid #c9dfff;
     border-radius: 14px;
 
     box-shadow:
         0 0 10px rgba(190,220,255,0.5),
-        0 0 25px rgba(100,149,237,0.35),
-        inset 0 0 15px rgba(255,255,255,0.12);
+        0 0 25px rgba(100,149,237,0.35);
 }
 
 /* Decorative stars */
@@ -500,41 +406,32 @@ header {
     content: "✧ ☾ ✦ ☽ ✧";
     display: block;
     color: #e5f1ff;
-    font-size: 19px;
-    letter-spacing: 5px;
-    padding: 2px 0 12px;
-    text-shadow: 0 0 6px var(--magic), 0 0 15px #6495ed;
+    font-size: 16px;
+    letter-spacing: 4px;
+    padding-bottom: 8px;
 }
 
-/* Image container */
+/* IMAGE WINDOW */
 
 .author-card a {
     display: block;
     position: relative;
     width: 100%;
-    height: clamp(220px, 28vw, 320px);
+    height: 190px;
     overflow: hidden;
     border-radius: 7px;
 }
 
-
-
-
-/* Author photograph - smaller inside frame */
-/* AUTHOR PHOTOGRAPH */
+/* AUTHOR PHOTO */
 
 .author-card a img:not(.frame-overlay) {
     position: absolute;
-
-    top: 0;
-    left: 0;
-
-    width: 100%;
-    height: 100%;
-
+    top: 15%;
+    left: 15%;
+    width: 70%;
+    height: 70%;
     object-fit: cover;
     object-position: center;
-
     z-index: 1;
 }
 
@@ -542,65 +439,68 @@ header {
 
 .author-card a img.frame-overlay {
     position: absolute;
-
-    top: 0;
-    left: 0;
-
+    inset: 0;
     width: 100%;
     height: 100%;
-
-    object-fit: contain;
-
+    object-fit: fill;
     z-index: 2;
-
     pointer-events: none;
 }
 
-    
-/* Author name */
+/* AUTHOR NAME */
 
 .author-card span {
     display: block;
-    padding: 12px 8px;
+    padding: 10px 4px 5px;
     font-family: "Cinzel Decorative", serif;
-    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    font-size: 0.8rem;
     line-height: 1.3;
-    color: #F5EBDD;
+    color: var(--magic);
 }
 
-@media (max-width: 768px) {
-    .author-card {
-        width: 170px;
-        margin-right: 15px;
+/* CAROUSEL ANIMATION */
+
+@keyframes scrollImages {
+    from {
+        transform: translateX(0);
     }
 
-    .author-card a {
-        height: 220px;
+    to {
+        transform: translateX(-50%);
     }
 }
 
 /* MOBILE */
 
 @media (max-width: 768px) {
-    .author-card a img:not(.frame-overlay) {
-        height: 220px;
+    .author-card {
+        flex: 0 0 165px;
+        width: 165px;
+        margin-right: 15px;
+        padding: 8px;
+    }
+
+    .author-card a {
+        height: 165px;
+    }
+
+    .author-card span {
+        font-size: 0.7rem;
+    }
+
+    .carousel-track {
+        animation-duration: 90s;
     }
 }
-
-
-
-
 
 /* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
-
-    .author-card,
-    .author-card img {
-        transition: none;
+    .carousel-track {
+        animation: none;
     }
-
 }
+
 
 
 
