@@ -114,7 +114,7 @@ body {
 
     height:2px;
 
-    background:—-magic;
+    background:var(—magic);
 
     opacity:0.4;
 
@@ -245,7 +245,7 @@ nav a {
 
 nav li:last-child a {
 
-    background:—-magic;
+    background:var(—magic);
 
     color:var(--night);
 
@@ -265,7 +265,7 @@ nav li:last-child a:hover {
 
     background:var(--night);
 
-    color:—-magic;
+    color:var(—-magic);
 
     transform:translateY(-2px);
 
@@ -393,7 +393,7 @@ header {
     background: var(--midnight);
     border-radius: 12px;
     overflow: hidden;
-    color: —-magic;
+    color: var(—-magic);
 }
 
 /* Author photograph */
@@ -411,7 +411,7 @@ header {
     font-family: "Cinzel Decorative", serif;
     font-size: clamp(0.75rem, 1.5vw, 1rem);
     line-height: 1.3;
-    color: —-magic;
+    color: var(—magic);
 }
 
 /* Existing standalone carousel images */
@@ -509,7 +509,7 @@ header {
     font-size: 19px;
     letter-spacing: 5px;
     padding: 2px 0 12px;
-    text-shadow: 0 0 6px —-magic, 0 0 15px #6495ed;
+    text-shadow: 0 0 6px var(—magic), 0 0 15px #6495ed;
 }
 
 /* Image container */
@@ -786,62 +786,33 @@ header {
 
 /* SECTIONS */
 
-
 section {
-
-    text-align:center;
-
-    position:relative;
-
-
-    width:100%;
-
-    max-width:1100px;
-
-
+    text-align: center;
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
     margin: 25px auto 80px;
 
-
     padding:
+        clamp(50px, 7vw, 80px)
+        clamp(20px, 5vw, 50px);
 
-        clamp(50px,7vw,80px)
+    background: var(--magic);
 
-        clamp(20px,5vw,50px);
+    border: 2px solid var(--midnight);
 
+    color: var(--night);
+    border-radius: 18px;
 
-
-    background:-—magic;
-
-
-
-    border:
-
-        2px solid var(--night);
-
-
-
-    color:var(--night);
-
-
-
-    border-radius:18px;
-
-
-
-    opacity:0;
-
-
-    transform:translateY(40px);
-
-
+    opacity: 0;
+    transform: translateY(40px);
 
     transition:
-
         opacity 1s ease,
-
         transform 1s ease;
-
 }
+
+
 
 
 
@@ -891,7 +862,7 @@ section::before {
 
 
 
-    color:—-magic;
+    color:var(—magic);
 
 
 
@@ -1013,7 +984,7 @@ section p {
 
 
 
-    color:—-magic;
+    color:var(—magic);
 
 }
 
@@ -1046,7 +1017,7 @@ section p {
 .card p {
 
 
-    color:—-magic;
+    color:var(—magic);
 
 
 
@@ -1104,7 +1075,7 @@ section p {
 
 
 
-    color:—-magic;
+    color:var(—magic);
 
 
 
@@ -1226,7 +1197,7 @@ section p {
 
 
 
-    color:—-magic;
+    color:var(—magic);
 
 }
 
@@ -1294,9 +1265,9 @@ footer {
         gap: 10px;
 
         background: var(--night);
-        color: —-magic;
+        color: var(—magic);
 
-        border: 1px solid —-magic;
+        border: 1px solid var(—magic);
         border-radius: 25px;
 
         padding: 10px 25px;
@@ -1309,7 +1280,7 @@ footer {
     }
 
     .menu-toggle:hover {
-        background: —-magic;
+        background: var(—magic);
         color: var(--night);
     }
 
@@ -1370,7 +1341,7 @@ footer {
         margin: 10px auto;
         padding: 10px 25px;
 
-        background: —-magic;
+        background: var(—magic);
         color: var(--night);
 
         border-radius: 25px;
@@ -1706,7 +1677,7 @@ Discover More
 
 
 
-<section id="event" style="background:#f5f7fb;">
+<section id="event">
 
 
 <div class="container">
