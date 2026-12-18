@@ -488,10 +488,9 @@ header {
 
 
 
- 
-/* =================================
-   MAGICAL CELESTIAL AUTHOR FRAMES
-================================= */
+/* =========================================
+   ENCHANTED CELESTIAL PORTRAIT FRAMES
+========================================= */
 
 .author-card {
     flex: 0 0 auto;
@@ -500,54 +499,118 @@ header {
 
     margin-right: 25px;
 
-    padding: 9px;
+    padding: 12px;
 
     position: relative;
 
     text-align: center;
 
-    background: linear-gradient(
-        145deg,
-        #191970,
-        #243b75,
-        #191970
-    );
+    background:
+        linear-gradient(
+            145deg,
+            #273d79,
+            #101943,
+            #273d79
+        );
 
-    border: 2px solid rgba(156,199,255,0.85);
+    border: 2px solid #c9dfff;
 
-    border-radius: 16px;
+    border-radius: 14px;
 
     overflow: hidden;
 
     box-shadow:
-        0 0 10px rgba(156,199,255,0.4),
-        0 0 22px rgba(100,149,237,0.25),
-        inset 0 0 15px rgba(156,199,255,0.12);
+        0 0 10px rgba(190,220,255,0.5),
+        0 0 25px rgba(100,149,237,0.35),
+        inset 0 0 15px rgba(255,255,255,0.12);
 
-    transition: all 0.5s ease;
+    transition: 0.5s ease;
 }
 
-/* DECORATIVE CELESTIAL DETAILS */
+/* CELESTIAL TOP DECORATION */
 
 .author-card::before {
-    content: "✦  ✧  ☾  ✧  ✦";
+    content: "✧  ☾  ✦  ☽  ✧";
 
     display: block;
 
-    color: #dceaff;
+    color: #e5f1ff;
 
-    font-size: 15px;
+    font-size: 19px;
 
     letter-spacing: 5px;
 
-    padding: 5px 0 9px;
+    padding: 2px 0 12px;
 
     text-shadow:
-        0 0 8px #6495ED,
-        0 0 15px white;
+        0 0 6px white,
+        0 0 15px #6495ed;
 }
 
-/* IMAGE */
+/* ORNATE PHOTO FRAME */
+
+.author-card a {
+    display: block;
+
+    position: relative;
+
+    padding: 7px;
+
+    border: 2px solid #dceaff;
+
+    border-radius: 7px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #edf5ff,
+            #7699cb,
+            #edf5ff,
+            #49699c
+        );
+
+    box-shadow:
+        0 0 12px rgba(190,220,255,0.7),
+        inset 0 0 8px #ffffff;
+}
+
+/* FOUR DECORATIVE CORNERS */
+
+.author-card a::before {
+    content: "✦";
+
+    position: absolute;
+
+    top: -12px;
+    left: -9px;
+
+    color: white;
+
+    font-size: 23px;
+
+    z-index: 2;
+
+    text-shadow: 0 0 8px #6495ed;
+}
+
+.author-card a::after {
+    content: "✦";
+
+    position: absolute;
+
+    bottom: -12px;
+    right: -9px;
+
+    color: white;
+
+    font-size: 23px;
+
+    z-index: 2;
+
+    text-shadow: 0 0 8px #6495ed;
+}
+
+/* AUTHOR PHOTOGRAPH */
 
 .author-card img {
     display: block;
@@ -558,56 +621,51 @@ header {
 
     object-fit: cover;
 
-    border-radius: 9px;
+    border-radius: 3px;
 
-    border: 1px solid rgba(255,255,255,0.65);
+    border: 1px solid white;
 
-    box-shadow:
-        0 0 12px rgba(156,199,255,0.4);
-
-    transition: transform 0.5s ease;
+    transition: 0.5s ease;
 }
 
-/* AUTHOR NAME */
+/* DECORATIVE NAMEPLATE */
 
 .author-card span {
     display: block;
 
-    padding: 13px 5px 8px;
+    margin-top: 12px;
+
+    padding: 10px 5px;
 
     font-family: "Cinzel Decorative", serif;
 
-    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    font-size: clamp(0.7rem, 1.3vw, 0.95rem);
 
     line-height: 1.5;
 
     color: white;
 
+    border-top: 1px solid rgba(220,235,255,0.7);
+
     text-shadow:
-        0 0 8px rgba(156,199,255,0.7);
+        0 0 8px rgba(190,220,255,0.8);
 }
 
-/* MAGICAL HOVER EFFECT */
+/* MAGICAL HOVER */
 
 .author-card:hover {
-    transform: translateY(-8px) scale(1.03);
+    transform: translateY(-8px) scale(1.035);
 
     border-color: white;
 
     box-shadow:
-        0 0 15px rgba(255,255,255,0.6),
-        0 0 30px rgba(100,149,237,0.8),
-        0 0 50px rgba(156,199,255,0.4);
+        0 0 15px white,
+        0 0 30px #6495ed,
+        0 0 50px rgba(156,199,255,0.7);
 }
 
 .author-card:hover img {
-    transform: scale(1.025);
-}
-
-/* PAUSE CAROUSEL ON HOVER */
-
-.image-carousel:hover .carousel-track {
-    animation-play-state: paused;
+    filter: brightness(1.08);
 }
 
 /* MOBILE */
@@ -616,14 +674,14 @@ header {
 
     .author-card {
         width: 170px;
-        margin-right: 18px;
     }
 
     .author-card img {
         height: 220px;
     }
-
 }
+
+ 
 
 /* REDUCED MOTION */
 
