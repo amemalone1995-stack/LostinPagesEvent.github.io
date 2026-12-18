@@ -5,133 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Our Wonderful Authors</title>
-
 <style>
-body {
-  margin: 0;
-  background: #ead9b7;
-  font-family: Georgia, serif;
-}
+
+/* AUTHOR BOOK SECTION */
 
 .author-books {
   padding: 60px 20px;
-  text-align: center;
-}
-
-.author-books h1 {
-  color: #49332f;
-  margin-bottom: 40px;
-}
-
-.bookshelf {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  gap: 6px;
-  padding: 10px;
-  border-bottom: 12px solid #49332f;
-  max-width: 800px;
-  margin: auto;
-}
-
-.book {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 65px;
-  height: 270px;
-  color: #e9c98a;
-  text-decoration: none;
-  box-shadow: 3px 4px 8px #0005;
-  transition: transform .3s;
-  border-radius: 3px;
-}
-
-.book:hover {
-  transform: translateY(-15px);
-}
-
-.book span {
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-.book-1 { background: #a0171d; height: 260px; }
-.book-2 { background: #49332f; height: 290px; }
-.book-3 { background: #c77b68; height: 250px; }
-.book-4 { background: #6d443c; height: 310px; }
-.book-5 { background: #761016; height: 275px; }
-
-@media(max-width: 600px) {
-  .bookshelf {
-    flex-wrap: wrap;
-    border: none;
-  }
-
-  .book {
-    width: 45px;
-    height: 200px;
-  }
-
-  .book span {
-    font-size: 10px;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<section class="author-books">
-
-<h1>Our Wonderful Authors</h1>
-
-<div class="bookshelf">
-
-<a href="#" class="book book-1">
-<span>Georgia Leighton</span>
-</a>
-
-<a href="#" class="book book-2">
-<span>Sarah Underwood</span>
-</a>
-
-<a href="#" class="book book-3">
-<span>Imani Errui</span>
-</a>
-
-<a href="#" class="book book-4">
-<span>Katie Lumsden</span>
-</a>
-
-<a href="#" class="book book-5">
-<span>Heba Al-Wasity</span>
-</a>
-
-</div>
-</section>
-
-</body>
-</html>
-
-
-/* AUTHOR BOOKS SECTION */
-
-.author-books {
-  padding: 70px 20px;
   background: #ead9b7;
-  text-align: center;
-}
-
-.author-books h2 {
-  font-family: Georgia, serif;
-  font-size: 32px;
-  color: #49332f;
-  margin-bottom: 45px;
 }
 
 /* BOOKSHELF */
@@ -140,12 +20,10 @@ body {
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: 6px;
+  gap: 5px;
   max-width: 1100px;
-  margin: 0 auto;
+  margin: auto;
   perspective: 1000px;
-  border-bottom: 12px solid #49332f;
-  padding: 0 15px 0;
 }
 
 /* INDIVIDUAL BOOKS */
@@ -155,168 +33,117 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-
-  width: 65px;
+  flex: 0 0 65px;
   height: 280px;
-
   text-decoration: none;
-  color: #e9c98a;
-
+  color: #ead9b7;
   border-radius: 3px 5px 5px 3px;
 
   box-shadow:
-    inset 5px 0 8px rgba(255,255,255,0.15),
-    inset -4px 0 6px rgba(0,0,0,0.25),
-    4px 5px 8px rgba(0,0,0,0.2);
+    inset 5px 0 8px rgba(255,255,255,.15),
+    inset -4px 0 6px rgba(0,0,0,.2),
+    4px 5px 8px rgba(0,0,0,.2);
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
-
+  transition: transform .3s ease;
   transform-origin: bottom center;
-  overflow: hidden;
 }
 
-/* BOOK SPINE TEXT */
+/* AUTHOR NAMES */
 
 .book span {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
-
   font-family: Georgia, serif;
-  font-size: 14px;
-  font-weight: bold;
-  letter-spacing: 1.5px;
-
+  font-size: 15px;
+  letter-spacing: 1px;
   text-align: center;
-  text-transform: uppercase;
-}
-
-/* DECORATIVE SPINE DETAILS */
-
-.book::before {
-  content: "";
-  position: absolute;
-  top: 12px;
-  bottom: 12px;
-  left: 7px;
-  right: 7px;
-
-  border-top: 1px solid rgba(233,201,138,0.65);
-  border-bottom: 1px solid rgba(233,201,138,0.65);
-
-  pointer-events: none;
-}
-
-.book::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 5px;
-  height: 100%;
-  background: rgba(0,0,0,0.18);
 }
 
 /* HOVER EFFECT */
 
 .book:hover {
   transform: translateY(-15px) rotate(-2deg);
-
-  box-shadow:
-    0 12px 18px rgba(0,0,0,0.3),
-    inset 5px 0 8px rgba(255,255,255,0.15);
 }
 
-/* INDIVIDUAL BOOK COLOURS AND HEIGHTS */
+/* BOOK COLOURS AND HEIGHTS */
 
 .book-1 {
-  background: linear-gradient(
-    90deg,
-    #761016,
-    #a0171d,
-    #761016
-  );
+  background: #a0171d;
   height: 260px;
 }
 
 .book-2 {
-  background: linear-gradient(
-    90deg,
-    #30201e,
-    #49332f,
-    #30201e
-  );
+  background: #49332f;
   height: 290px;
 }
 
 .book-3 {
-  background: linear-gradient(
-    90deg,
-    #a65e50,
-    #c77b68,
-    #a65e50
-  );
+  background: #c77b68;
   height: 250px;
 }
 
 .book-4 {
-  background: linear-gradient(
-    90deg,
-    #503029,
-    #6d443c,
-    #503029
-  );
+  background: #6d443c;
   height: 310px;
 }
 
 .book-5 {
-  background: linear-gradient(
-    90deg,
-    #761016,
-    #a0171d,
-    #761016
-  );
+  background: #a0171d;
   height: 275px;
 }
 
-/* TABLET */
+/* MOBILE RESPONSIVENESS */
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
+
   .bookshelf {
     flex-wrap: wrap;
-    align-items: flex-end;
     gap: 8px;
   }
 
   .book {
-    width: 55px;
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 480px) {
-  .author-books {
-    padding: 45px 10px;
-  }
-
-  .author-books h2 {
-    font-size: 25px;
-  }
-
-  .bookshelf {
-    justify-content: center;
-    flex-wrap: wrap;
-    border-bottom: none;
-  }
-
-  .book {
-    width: 45px;
+    flex-basis: 45px;
     height: 200px;
   }
 
   .book span {
-    font-size: 10px;
-    letter-spacing: 1px;
+    font-size: 11px;
   }
+
 }
+
+</style>
+</head>
+
+<body>
+
+<section class="author-books">
+
+  <div class="bookshelf">
+
+    <a href="#" class="book book-1">
+      <span>Georgia Leighton</span>
+    </a>
+
+    <a href="#" class="book book-2">
+      <span>Sarah Underwood</span>
+    </a>
+
+    <a href="#" class="book book-3">
+      <span>Imani Errui</span>
+    </a>
+
+    <a href="#" class="book book-4">
+      <span>Katie Lumsden</span>
+    </a>
+
+    <a href="#" class="book book-5">
+      <span>Heba Al-Wasity</span>
+    </a>
+
+  </div>
+
+</section>
+
+</body>
+</html>
