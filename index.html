@@ -462,37 +462,23 @@ header {
 
 /* AUTHOR NAME */
 
-.author-info {
-    text-align: center;
-    padding: 10px 4px 5px;
-}
-
-.author-info span {
+.author-card span {
     display: block;
     font-family: "Cinzel Decorative", serif;
     color: var(--magic);
     line-height: 1.5;
+    font-size: 0.8rem;
 }
 
-.author-name {
-    font-size: 0.85rem;
-}
-
-.author-role {
-    font-size: 0.7rem;
-}
-
-/* Stars underneath both lines */
-
-.author-info::after {
+/* Stars underneath both spans */
+.author-card span:last-of-type::after {
     content: "✧ ☾ ✦ ☽ ✧";
     display: block;
     color: #e5f1ff;
     font-size: 16px;
     letter-spacing: 4px;
     padding-top: 8px;
-    text-shadow: 0 0 6px var(--magic),
-                 0 0 15px #6495ed;
+    text-shadow: 0 0 6px var(--magic), 0 0 15px #6495ed;
 }
 
     
