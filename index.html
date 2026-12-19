@@ -363,21 +363,37 @@ header {
 /* =================================
    AUTHOR IMAGE CAROUSEL
 ================================= */
-
 .image-carousel {
     width: min(100%, 1200px);
     margin: 0 auto 35px;
-    overflow: hidden;
+    overflow-x: auto;
+    overflow-y: hidden;
+
     border-radius: 16px;
     border: 3px solid rgba(156, 199, 255, 0.7);
+
     box-shadow: 0 0 20px rgba(156, 199, 255, 0.35);
+
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #c9dfff #191970;
 }
+
 
 .carousel-track {
     display: flex;
     width: max-content;
     align-items: stretch;
-    animation: scrollImages 120s linear infinite;
+
+    animation: scrollImages 60s linear infinite;
+}
+
+/* Pause when visitors interact */
+
+.image-carousel:hover .carousel-track,
+.image-carousel:active .carousel-track {
+    animation-play-state: paused;
 }
 
 /* AUTHOR CARD */
@@ -490,6 +506,16 @@ header {
 
     .carousel-track {
         animation-duration: 90s;
+    }
+}
+
+@keyframes scrollImages {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
     }
 }
 
@@ -1909,6 +1935,25 @@ navMenu.querySelectorAll("a").forEach(link => {
             "fa-solid fa-bars";
 
     });
+
+});
+
+    // Pause automatic carousel when manually scrolling
+
+const carousel = document.querySelector(".image-carousel");
+const track = document.querySelector(".carousel-track");
+
+let scrollTimeout;
+
+carousel.addEventListener("scroll", function () {
+
+    track.style.animationPlayState = "paused";
+
+    clearTimeout(scrollTimeout);
+
+    scrollTimeout = setTimeout(() => {
+        track.style.animationPlayState = "running";
+    }, 3000);
 
 });
 
