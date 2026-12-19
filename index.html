@@ -84,16 +84,17 @@ body {
     overflow-x: hidden;
 }
 
-/* IPAD AND MOBILE */
+/* MOBILE BACKGROUND - VERTICAL */
 
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 768px) {
     body {
-        background-size: 100% auto;
+        background-size: auto 100vh;
         background-position: center top;
         background-repeat: repeat-y;
         background-attachment: scroll;
     }
 }
+        
 
 
 
@@ -484,7 +485,7 @@ header {
     font-size: 0.8rem;
 }
 
-/* Stars underneath both spans */
+/* Stars */
 .author-card span:last-of-type::after {
     content: "✧ ☾ ✦ ☽ ✧";
     display: block;
@@ -1211,8 +1212,8 @@ footer {
         justify-content: center;
         gap: 10px;
 
-        background: var(--night);
-        color: var(-—magic);
+        background: var(--magic);
+        color: var(-—night);
 
         border: 1px solid var(--magic);
         border-radius: 25px;
