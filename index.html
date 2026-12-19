@@ -51,43 +51,50 @@ h3,
 }
 
 
-/* BASE BACKGROUND */
 
-/* BASE BACKGROUND */
+/* UNIVERSAL SKY BACKGROUND */
+
+html {
+    min-height: 100%;
+    background-color: #191970;
+}
 
 body {
+    min-height: 100vh;
+    margin: 0;
+
     font-family: "Cormorant Garamond", serif;
     color: var(--text);
-    overflow-x: hidden;
     font-weight: 700;
 
     background-color: #191970;
 
     background-image:
         linear-gradient(
-            rgba(7,12,24,0.40),
-            rgba(7,12,24,0.40)
+            rgba(7,12,24,0.25),
+            rgba(7,12,24,0.25)
         ),
-        url("images/Sky.png");
+        url("./images/Sky.png");
 
     background-repeat: repeat-y;
-    background-position: top center;
+    background-position: center top;
     background-size: 100% auto;
     background-attachment: scroll;
+
+    overflow-x: hidden;
 }
 
+/* IPAD AND MOBILE */
 
-/* MOBILE BACKGROUND */
-
-@media screen and (max-width: 768px) {
-
+@media screen and (max-width: 1024px) {
     body {
-        background-size: auto 100vh;
-        background-position: top center;
+        background-size: 100% auto;
+        background-position: center top;
         background-repeat: repeat-y;
+        background-attachment: scroll;
     }
-
 }
+
 
 
 
@@ -1322,28 +1329,7 @@ footer {
 
 }
 
-/* MOBILE-ONLY VERTICAL BACKGROUND */
 
-@media (max-width: 768px) {
-
-    body {
-        background-image:
-            linear-gradient(
-                rgba(7,12,24,0.40),
-                rgba(7,12,24,0.40)
-            ),
-            url("images/Sky.png");
-
-        background-repeat: repeat-y;
-
-        background-position: top center;
-
-        background-size: 100% auto;
-
-        background-attachment: scroll;
-    }
-
-}
 </style>
 
 </head>
