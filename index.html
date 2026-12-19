@@ -413,14 +413,18 @@ header {
 
 /* AUTHOR CARD */
 
-.author-card {
-    flex: 0 0 250px;
-    width: 250px;
-    margin-right: 20px;
-    padding: 10px;
-    position: relative;
-    text-align: center;
-    overflow: hidden;
+.author-card a img:not(.frame-overlay) {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+}
 
     background: var(--night);
     border: 2px solid #c9dfff;
