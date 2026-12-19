@@ -51,8 +51,8 @@ h3,
 }
 
 
+/* BASE BACKGROUND */
 
-/* BASE */
 body {
     font-family: "Cormorant Garamond", serif;
     color: var(--text);
@@ -69,12 +69,30 @@ body {
         url("images/Sky.png");
 
     background-repeat: repeat-y;
-
     background-position: top center;
-
     background-size: 100% auto;
-
     background-attachment: scroll;
+}
+
+
+/* PHONE BACKGROUND ONLY */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        background-image:
+            linear-gradient(
+                rgba(7,12,24,0.40),
+                rgba(7,12,24,0.40)
+            ),
+            url("images/Sky-Mobile.png");
+
+        background-repeat: repeat-y;
+        background-position: top center;
+        background-size: 100% auto;
+        background-attachment: scroll;
+    }
+
 }
 
 
