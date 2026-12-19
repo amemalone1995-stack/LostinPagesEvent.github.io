@@ -419,12 +419,7 @@ header {
 /* Decorative stars */
 
 .author-card::before {
-    content: "✧ ☾ ✦ ☽ ✧";
-    display: block;
-    color: #e5f1ff;
-    font-size: 16px;
-    letter-spacing: 4px;
-    padding-bottom: 8px;
+    content: none;
 }
 
 /* IMAGE WINDOW */
@@ -437,6 +432,8 @@ header {
     overflow: hidden;
     border-radius: 7px;
 }
+
+ 
 
 /* AUTHOR PHOTO */
 .author-card a img:not(.frame-overlay) {
@@ -474,6 +471,17 @@ header {
     color: var(--magic);
 }
 
+.author-card span::after {
+    content: "✧ ☾ ✦ ☽ ✧";
+    display: block;
+    color: #e5f1ff;
+    font-size: 16px;
+    letter-spacing: 4px;
+    padding-top: 8px;
+    text-shadow: 0 0 6px var(--magic), 0 0 15px #6495ed;
+}
+
+    
 /* CAROUSEL ANIMATION */
 
 @keyframes scrollImages {
