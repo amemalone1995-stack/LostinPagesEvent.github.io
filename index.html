@@ -462,23 +462,37 @@ header {
 
 /* AUTHOR NAME */
 
-.author-card span {
-    display: block;
+.author-info {
+    text-align: center;
     padding: 10px 4px 5px;
-    font-family: "Cinzel Decorative", serif;
-    font-size: 0.8rem;
-    line-height: 1.3;
-    color: var(--magic);
 }
 
-.author-card span::after {
+.author-info span {
+    display: block;
+    font-family: "Cinzel Decorative", serif;
+    color: var(--magic);
+    line-height: 1.5;
+}
+
+.author-name {
+    font-size: 0.85rem;
+}
+
+.author-role {
+    font-size: 0.7rem;
+}
+
+/* Stars underneath both lines */
+
+.author-info::after {
     content: "✧ ☾ ✦ ☽ ✧";
     display: block;
     color: #e5f1ff;
     font-size: 16px;
     letter-spacing: 4px;
     padding-top: 8px;
-    text-shadow: 0 0 6px var(--magic), 0 0 15px #6495ed;
+    text-shadow: 0 0 6px var(--magic),
+                 0 0 15px #6495ed;
 }
 
     
@@ -1461,8 +1475,8 @@ footer {
 
     </a>
 
-    <span>Andy Darcy Theo 
-        Author - YA Fantasy</span>
+    <span>Andy Darcy Theo </span>
+    <span> Author - YA Fantasy</span>
 
 </div>
 
@@ -1484,8 +1498,8 @@ footer {
 
     </a>
 
-    <span>Ciara Delahunt
-        Author - Paranormal Romance</span>
+    <span>Ciara Delahunt</span>
+       <span> Author - Paranormal Romance</span>
 
 </div>
 
@@ -1506,9 +1520,9 @@ footer {
 
     </a>
 
-    <span>Georgia Leighton
-        Author - Fantasy</span>
-
+    <span>Georgia Leighton</span>
+    <span>Author - Fantasy</span>
+    
 </div>
     
 <div class="author-card">
@@ -1528,8 +1542,8 @@ footer {
 
     </a>
 
-    <span>Imani Erriu
-        Author - Romantasy</span>
+    <span>Imani Erriu</span>
+    <span>Author - Romantasy</span>
 
 </div>
 
@@ -1550,8 +1564,8 @@ footer {
 
     </a>
 
-    <span>Venetia Constantine
-        Author - YA Fantasy</span>
+    <span>Venetia Constantine</span>
+    <span>Author - YA Fantasy</span>
 
 </div>
 
