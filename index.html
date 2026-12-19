@@ -752,18 +752,6 @@ section {
 
 
 
-section.show {
-
-
-    opacity:1;
-
-
-    transform:translateY(0);
-
-}
-
-
-
 /* DECORATIVE STARS */
 
 
@@ -1291,20 +1279,6 @@ footer {
 
 
 @media(prefers-reduced-motion:reduce){
-
-
-    section {
-
-
-        transition:none;
-
-
-        opacity:1;
-
-
-        transform:none;
-
-    }
 
 
 
@@ -1853,38 +1827,8 @@ for (let i = 0; i < 60; i++) {
 
 
 
-const sections = document.querySelectorAll("section");
 
 
-
-const observer = new IntersectionObserver(entries => {
-
-
-    entries.forEach(entry => {
-
-
-        if (entry.isIntersecting) {
-
-
-            entry.target.classList.add("show");
-
-
-        }
-
-
-    });
-
-
-}, {
-
-    threshold:0.15
-
-});
-
-
-
-
-sections.forEach(section => observer.observe(section));
 
 
 // MOBILE DROPDOWN MENU
