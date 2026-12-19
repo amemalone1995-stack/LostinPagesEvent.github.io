@@ -413,20 +413,18 @@ header {
 
 /* AUTHOR CARD */
 
-.author-card a img:not(.frame-overlay) {
-    display: block;
-    width: 100%;
-    height: 100%;
+.author-card {
+    flex: 0 0 250px;
+    width: 250px;
+    margin-right: 20px;
+    padding: 10px;
 
-    object-fit: cover;
-    object-position: center;
-
-    position: absolute;
-    top: 0;
-    left: 0;
-}
+    position: relative;
+    text-align: center;
+    overflow: hidden;
 
     background: var(--night);
+
     border: 2px solid #c9dfff;
     border-radius: 14px;
 
@@ -446,6 +444,65 @@ header {
 .author-card a {
     display: block;
     position: relative;
+
+    width: 100%;
+    height: 260px;
+
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+/* AUTHOR PHOTO */
+
+.author-card a img:not(.frame-overlay) {
+    display: block;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+/* AUTHOR NAME */
+
+.author-card span {
+    display: block;
+
+    font-family: "Cinzel Decorative", serif;
+    color: var(--magic);
+
+    line-height: 1.5;
+    font-size: 0.8rem;
+}
+
+/* DECORATIVE STARS */
+
+.author-card span:last-of-type::after {
+    content: "✧ ☾ ✦ ☽ ✧";
+
+    display: block;
+
+    color: #e5f1ff;
+    font-size: 16px;
+    letter-spacing: 4px;
+    padding-top: 8px;
+
+    text-shadow:
+        0 0 6px var(--magic),
+        0 0 15px #6495ed;
+}
+
+
+/* IMAGE WINDOW */
+
+.author-card a {
+    display: block;
+    position: relative;
     width: 100%;
     height: 260px;
     overflow: hidden;
@@ -454,17 +511,7 @@ header {
 
  
 
-/* AUTHOR PHOTO */
-.author-card a img:not(.frame-overlay) {
-    position: absolute;
-    top: 25%;
-    left: 15%;
-    width: 70%;
-    height: 70%;
-    object-fit: cover;
-    object-position: center;
-    z-index: 1;
-}
+
 
 
 /* AUTHOR NAME */
@@ -503,7 +550,8 @@ header {
 
 /* MOBILE */
 
-@media (max-width: 768px) {
+ @media (max-width: 768px) {
+
     .author-card {
         flex: 0 0 180px;
         width: 180px;
@@ -522,6 +570,7 @@ header {
     .carousel-track {
         animation-duration: 90s;
     }
+
 }
 
 @keyframes scrollImages {
