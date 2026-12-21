@@ -163,7 +163,40 @@ body {
 
 }
 
+/* INFORMATION RIBBON */
 
+.info-ribbon {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 12px;
+    background: var(--night);
+    color: var(--magic);
+    font-family: "Cinzel Decorative", serif;
+    font-size: clamp(0.6rem, 1vw, 0.85rem);
+    text-align: center;
+}
+
+.info-ribbon span {
+    white-space: nowrap;
+}
+
+.info-ribbon a {
+    color: var(--magic);
+    white-space: nowrap;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .info-ribbon {
+        gap: 6px;
+        padding: 10px 4px;
+        font-size: 0.55rem;
+    }
+}
 
 /* NAVIGATION */
 
