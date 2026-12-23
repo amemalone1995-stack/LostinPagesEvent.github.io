@@ -1352,31 +1352,33 @@ section p {
 
     text-shadow: 0 0 15px rgba(156, 199, 255, 0.4);
 }
+/
 /* =========================================
    6. SPONSORS
 ========================================= */
 
 .sponsors-section {
-    width: 100%;
-    text-align: center;
+    width: min(100%, 1200px);
     margin: 25px auto 35px;
+    padding: 20px;
+    text-align: center;
 }
 
 .sponsors-section h2 {
     color: var(--magic);
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .sponsors-container {
-    width: min(100%, 1200px);
+    width: 100%;
     margin: 0 auto;
-    padding: 15px;
+    padding: 25px;
 
     display: flex;
-    justify-content: center;
+    flex-direction: row;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
+    justify-content: flex-start;
+    gap: 35px;
 
     background: var(--night);
 
@@ -1384,16 +1386,80 @@ section p {
     border-radius: 16px;
 
     box-shadow: 0 0 20px rgba(156,199,255,0.35);
+
+    text-align: left;
 }
+
+/* SPONSOR IMAGE LEFT */
 
 .sponsors-container img {
     display: block;
-    width: auto;
-    max-width: 220px;
-    max-height: 140px;
-    height: auto;
+
+    width: 220px;
+    max-width: 30%;
+    height: 160px;
+
     object-fit: contain;
+    flex-shrink: 0;
 }
+
+/* SPONSOR TEXT RIGHT */
+
+.sponsor-info {
+    flex: 1;
+    color: var(--magic);
+    text-align: left;
+}
+
+.sponsor-info h3 {
+    font-family: "Cinzel Decorative", serif;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    margin-bottom: 12px;
+}
+
+.sponsor-info p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* SPONSOR LINK */
+
+.sponsor-info a {
+    display: inline-block;
+    color: var(--magic);
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* MOBILE SPONSOR LAYOUT */
+
+@media (max-width: 768px) {
+
+    .sponsors-section {
+        padding: 15px;
+    }
+
+    .sponsors-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .sponsors-container img {
+        width: 180px;
+        max-width: 100%;
+        height: 130px;
+    }
+
+    .sponsor-info {
+        text-align: center;
+    }
+
+}
+
 /* REDUCE MOTION */
 
 
