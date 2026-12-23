@@ -17,7 +17,49 @@
     --glass:rgba(255,255,255,0.12);
     --border:rgba(255,255,255,0.35);
 }
+/* UNIVERSAL SKY BACKGROUND */
 
+html {
+    min-height: 100%;
+    background-color: #191970;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    font-family: "Cormorant Garamond", serif;
+    color: var(--text);
+    font-weight: 450;
+
+    background-color: #191970;
+
+    background-image:
+        linear-gradient(
+            rgba(7,12,24,0.25),
+            rgba(7,12,24,0.25)
+        ),
+        url("./images/SKY.png");
+
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: 100% auto;
+    background-attachment: scroll;
+
+    overflow-x: hidden;
+}
+
+/* MOBILE BACKGROUND - VERTICAL */
+
+@media screen and (max-width: 768px) {
+    body {
+        background-size: auto 100vh;
+        background-position: center top;
+        background-repeat: repeat-y;
+        background-attachment: scroll;
+    }
+}
+    
 *{
     margin:0;
     padding:0;
@@ -26,7 +68,6 @@
 
 body{
     font-family:'Inter', sans-serif;
-    background:var(--midnight);
     color:white;
     min-height:100vh;
     overflow-x:hidden;
@@ -132,6 +173,7 @@ h1{
 
 .back{
     display:inline-block;
+
     padding:14px 30px;
     background:white;
     color:var(--night);
