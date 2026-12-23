@@ -1354,7 +1354,48 @@ section p {
 
     text-shadow: 0 0 15px rgba(156, 199, 255, 0.4);
 }
+/* =========================================
+   6. SPONSORS
+========================================= */
 
+.sponsors-section {
+    width: 100%;
+    text-align: center;
+    margin: 25px auto 35px;
+}
+
+.sponsors-section h2 {
+    color: var(--magic);
+    margin-bottom: 15px;
+}
+
+.sponsors-container {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    background: var(--night);
+
+    border: 3px solid rgba(156,199,255,0.7);
+    border-radius: 16px;
+
+    box-shadow: 0 0 20px rgba(156,199,255,0.35);
+}
+
+.sponsors-container img {
+    display: block;
+    width: auto;
+    max-width: 220px;
+    max-height: 140px;
+    height: auto;
+    object-fit: contain;
+}
 /* REDUCE MOTION */
 
 
@@ -1513,24 +1554,6 @@ section p {
 <div class="sponsors-section">
 
     <h2>Meet Our Sponsors</h2>
-
-    <div class="sponsors-container"
-     style="
-        
-        width: min(100%, 1200px);
-        margin: 0 auto 35px;
-        padding: 15px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 25px;
-        background: var(--night);
-        border: 3px solid rgba(156,199,255,0.7);
-        border-top: none;
-        border-radius: 0 0 16px 16px;
-        box-shadow: 0 0 20px rgba(156,199,255,0.35);
-     ">
         
         <a href="SPONSOR-LINK" target="_blank"
            rel="noopener noreferrer">
